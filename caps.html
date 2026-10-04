@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>YOFREZ.CREW | Caps</title>
+
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/caps.css">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+
+<body>
+
+
+<header>
+
+<div class="container navbar">
+
+
+<div class="logo">
+
+<a href="index.html">
+
+<img src="assets/logo.jpg">
+
+</a>
+
+
+<span>
+YOFREZ<span class="dot">.CREW</span>
+</span>
+
+
+</div>
+
+
+
+<nav>
+
+<ul>
+
+<li>
+<a href="index.html">
+HOME
+</a>
+</li>
+
+
+<li>
+<a class="active" href="caps.html">
+SHOP
+</a>
+</li>
+
+
+<li>
+<a href="crew.html">
+CREW
+</a>
+</li>
+
+
+</ul>
+
+</nav>
+
+
+<div class="menu-btn">
+
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+
+
+</div>
+
+</header>
+
+
+
+
+
+
+<!-- CAPS HERO -->
+
+
+<section class="caps-hero">
+
+
+<div class="container">
+
+
+<h1>
+YOFREZ SHOP
+</h1>
+
+
+<p>
+Premium streetwear headwear collection
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- FILTER -->
+
+
+<section class="caps-section">
+
+
+<div class="container">
+
+
+
+<div class="filter">
+
+
+<button class="filter-btn active" data-filter="all">
+ALL
+</button>
+
+
+<button class="filter-btn" data-filter="topi">
+TOPI
+</button>
+
+
+<button class="filter-btn" data-filter="tshirt">
+T-SHIRT
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="caps-grid">
+
+
+
+
+
+
+<!-- ===== PRODUK 1 (TOPI) ===== -->
+<div class="cap-card topi">
+
+    <!-- FOTO UTAMA PRODUK (1 foto saja yang tampil di menu/kartu).
+         Klik foto ini akan membuka modal berisi carousel 3 foto
+         (bisa digeser pakai tombol < >). Array foto di dalam
+         openCaps() masih 3 slot — slot 2 & 3 sementara placeholder
+         foto yang sama, ganti begitu ada foto tambahan. -->
+    <img src="assets/cap1.jpg" alt="YFC Classic" class="cap-main-photo"
+    onclick="openCaps('YFC Classic',149000,['assets/cap1.jpg','assets/biru1.png','assets/biru2.png','assets/biru3.png','assets/biru4.png','assets/biru5.png','assets/model3.jpg'],specsYfcClassic,0)">
+
+
+    <div class="cap-info">
+
+        <h2>
+        YFC CLASSIC
+        </h2>
+
+        <p>
+        Rp149.000
+        </p>
+
+        <button onclick="openCaps('YFC Classic',149000,['assets/cap1.jpg','assets/biru1.png','assets/biru2.png','assets/biru3.png','assets/biru4.png','assets/biru5.png','assets/model3.jpg'],specsYfcClassic,0)">
+        DETAIL
+        </button>
+
+    </div>
+
+</div>
+<!-- ===== END PRODUK 1 ===== -->
+
+
+
+
+
+
+
+<!-- ===== PRODUK 2 (TOPI) ===== -->
+<div class="cap-card topi">
+
+    <img src="assets/cap2.jpg" alt="Urban Edition" class="cap-main-photo"
+    onclick="openCaps('Urban Edition',169000,['assets/cap2.jpg','assets/cap2.jpg','assets/cap2.jpg'],specsUrbanEdition,0)">
+
+
+    <div class="cap-info">
+
+        <h2>
+        URBAN EDITION
+        </h2>
+
+        <p>
+        Rp149.000
+        </p>
+
+        <button onclick="openCaps('Urban Edition',169000,['assets/cap2.jpg','assets/cap2.jpg','assets/cap2.jpg'],specsUrbanEdition,0)">
+        DETAIL
+        </button>
+
+    </div>
+
+</div>
+<!-- ===== END PRODUK 2 ===== -->
+
+
+
+
+
+
+
+<!-- ===== PRODUK 3 (TOPI) ===== -->
+<div class="cap-card topi">
+
+    <img src="assets/cap3.jpg" alt="Limited Black" class="cap-main-photo"
+    onclick="openCaps('Limited Black',170000,['assets/cap3.jpg','assets/hitam2.png','assets/hitam3.png','assets/hitam4.png','assets/hitam5.png','assets/hitam4.png'],specsLimitedBlack,0)">
+
+
+    <div class="cap-info">
+
+        <h2>
+        LIMITED BLACK
+        </h2>
+
+        <p>
+        Rp170.000
+        </p>
+
+        <button onclick="openCaps('Limited Black',170000,['assets/cap3.jpg','assets/hitam2.png','assets/hitam3.png','assets/hitam4.png','assets/hitam5.png','assets/hitam1.png'],specsLimitedBlack,0)">
+        DETAIL
+        </button>
+
+    </div>
+
+</div>
+<!-- ===== END PRODUK 3 ===== -->
+
+
+
+
+
+
+
+<!-- ===== PRODUK 4 (T-SHIRT) ===== -->
+<!-- Foto masih pakai model1.jpg sebagai placeholder sementara.
+     Ganti ke foto produk t-shirt asli begitu sudah tersedia. -->
+<div class="cap-card tshirt">
+
+    <img src="assets/baju1.png" alt="Yofrez Tee Original" class="cap-main-photo"
+    onclick="openCaps('Yofrez Tee Original',299000,['assets/baju1.png','assets/baju2.png'],specsTeeOriginal,0)">
+
+
+    <div class="cap-info">
+
+        <h2>
+        YOFREZ TEE ORIGINAL
+        </h2>
+
+        <p>
+        Rp299.000
+        </p>
+
+        <button onclick="openCaps('Yofrez Tee Original',299000,['assets/baju1.png','assets/baju2.png'],specsTeeOriginal,0)">
+        DETAIL
+        </button>
+
+    </div>
+
+</div>
+<!-- ===== END PRODUK 4 ===== -->
+
+
+
+
+
+
+
+<!-- ===== PRODUK 5 (T-SHIRT) ===== -->
+<div class="cap-card tshirt">
+
+    <img src="assets/baju3.png" alt="Yofrez Oversize Tee" class="cap-main-photo"
+    onclick="openCaps('Yofrez Oversize Tee',299000,['assets/baju3.png','assets/baju4.png'],specsOversizeTee,0)">
+
+
+    <div class="cap-info">
+
+        <h2>
+        YOFREZ OVERSIZE TEE
+        </h2>
+
+        <p>
+        Rp299.000
+        </p>
+
+        <button onclick="openCaps('Yofrez Oversize Tee',299000,['assets/model2.jpg','assets/model2.jpg','assets/model2.jpg'],specsOversizeTee,0)">
+        DETAIL
+        </button>
+
+    </div>
+
+</div>
+<!-- ===== END PRODUK 5 ===== -->
+
+
+
+
+
+
+
+<!-- ===== PRODUK 6 (T-SHIRT) ===== -->
+<div class="cap-card tshirt">
+
+    <img src="assets/baju5.png" alt="Yofrez Graphic Tee" class="cap-main-photo"
+    onclick="openCaps('Yofrez Graphic Tee',299000,['assets/baju5.png','assets/baju6.png'],specsGraphicTee,0)">
+
+
+    <div class="cap-info">
+
+        <h2>
+        YOFREZ GRAPHIC TEE
+        </h2>
+
+        <p>
+        Rp299.000
+        </p>
+
+        <button onclick="openCaps('Yofrez Graphic Tee',299000,['assets/baju5.png','assets/baju6.png'],specsGraphicTee,0)">
+        DETAIL
+        </button>
+
+    </div>
+
+</div>
+<!-- ===== END PRODUK 6 ===== -->
+
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- MODAL -->
+
+
+<div class="cap-modal" id="capModal">
+
+
+<div class="cap-modal-box">
+
+
+<span class="close-cap">
+&times;
+</span>
+
+
+<!-- CAROUSEL FOTO DI DALAM MODAL: klik tombol < atau > untuk geser -->
+<div class="cap-modal-carousel">
+
+    <div class="cap-modal-slides" id="capModalSlides">
+        <!-- diisi otomatis lewat JS -->
+    </div>
+
+    <button class="cap-modal-prev" aria-label="Foto sebelumnya">&#10094;</button>
+    <button class="cap-modal-next" aria-label="Foto berikutnya">&#10095;</button>
+
+    <div class="cap-modal-dots" id="capModalDots">
+        <!-- diisi otomatis lewat JS -->
+    </div>
+
+</div>
+
+
+<h2 id="capName">
+</h2>
+
+
+<p id="capPrice">
+</p>
+
+
+<!-- DESKRIPSI PRODUK: diisi otomatis dalam bentuk list poin-poin
+     (Bahan, Detail, Ukuran, Perawatan) lewat JS -->
+<div id="capDesc" class="cap-desc">
+</div>
+
+
+
+<a id="capOrder"
+target="_blank">
+
+ORDER NOW
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<footer>
+
+
+<h2>
+YOFREZ<span>.CREW</span>
+</h2>
+
+
+<p>
+Wear Your Vibe.
+</p>
+
+
+</footer>
+
+
+
+
+
+
+<script src="js/main.js"></script>
+
+<script src="js/caps.js"></script>
+
+
+</body>
+
+</html>

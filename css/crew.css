@@ -1,0 +1,1193 @@
+/* =====================================
+   YOFREZ.CREW
+   CREW PAGE STYLE
+===================================== */
+
+
+/* FIX: crew.js menambahkan class ".show" saat elemen kena scroll,
+   tapi sistem animasi reveal di style.css hanya mengenali class
+   ".active" untuk memunculkan opacity. Akibatnya elemen di bawah
+   ini nyangkut permanen di opacity:0 (kelihatan kosong sampai
+   foto-nya diklik lewat lightbox). Baris ini menyambungkan
+   ".show" supaya berfungsi sama seperti ".active". */
+
+.section-heading.show,
+.gallery-item.show,
+.crew-member.show,
+.bts-item.show,
+.wall-item.show,
+.crew-intro.show {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+
+/* Judul Crew Wall dipindah ke tengah */
+
+.crew-wall .section-heading {
+
+    justify-content: center;
+
+    text-align: center;
+
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.crew-hero {
+
+    position: relative;
+
+    height: 92vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+
+    url('../assets/CrewUtama.jpg')
+
+    center / cover;
+
+    overflow: hidden;
+
+}
+
+
+.crew-hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+
+    linear-gradient(
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.8)
+    );
+
+}
+
+
+.crew-hero-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 1000px;
+
+    padding: 20px;
+
+}
+
+
+.hero-small {
+
+    font-size: 13px;
+
+    letter-spacing: 7px;
+
+    color: #ccc;
+
+    margin-bottom: 20px;
+
+}
+
+
+.crew-hero h1 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: clamp(7rem, 18vw, 16rem);
+
+    line-height: .8;
+
+    letter-spacing: 10px;
+
+    margin: 0;
+
+}
+
+
+.hero-description {
+
+    margin-top: 35px;
+
+    color: #ccc;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+.scroll-down {
+
+    display: inline-block;
+
+    margin-top: 70px;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    color: #aaa;
+
+}
+
+
+
+/* =====================================
+   INTRO
+===================================== */
+
+.crew-intro {
+
+    padding: 160px 0;
+
+}
+
+
+.crew-intro .container {
+
+    display: grid;
+
+    grid-template-columns: 120px 1fr;
+
+    gap: 60px;
+
+}
+
+
+.intro-number {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 5rem;
+
+    color: #555;
+
+}
+
+
+.intro-label {
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    color: #888;
+
+    margin-bottom: 25px;
+
+}
+
+
+.intro-content h2 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: clamp(3.5rem, 7vw, 7rem);
+
+    line-height: .9;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 40px;
+
+}
+
+
+.intro-content h2 span {
+
+    color: #777;
+
+}
+
+
+.intro-text {
+
+    max-width: 600px;
+
+    color: #aaa;
+
+    line-height: 2;
+
+    font-size: 15px;
+
+}
+
+
+
+/* =====================================
+   SECTION HEADING
+===================================== */
+
+.section-heading {
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 30px;
+
+    margin-bottom: 70px;
+
+}
+
+
+.section-number {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 2rem;
+
+    color: #666;
+
+}
+
+
+.section-heading p {
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    color: #777;
+
+    margin-bottom: 8px;
+
+}
+
+
+.section-heading h2 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: clamp(3rem, 6vw, 6rem);
+
+    line-height: .9;
+
+    letter-spacing: 2px;
+
+}
+
+
+
+/* =====================================
+   CAMPAIGN
+===================================== */
+
+.campaign {
+
+    padding: 120px 0 160px;
+
+}
+
+
+.featured-photo {
+
+    position: relative;
+
+    width: 100%;
+
+    height: 75vh;
+
+    overflow: hidden;
+
+    margin-bottom: 30px;
+
+}
+
+
+.featured-photo img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 1s ease;
+
+}
+
+
+.featured-photo:hover img {
+
+    transform: scale(1.03);
+
+}
+
+
+.photo-caption {
+
+    position: absolute;
+
+    bottom: 30px;
+
+    left: 35px;
+
+    z-index: 2;
+
+}
+
+
+.photo-caption span {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 2rem;
+
+}
+
+
+.photo-caption p {
+
+    color: #ccc;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+    margin-top: 5px;
+
+}
+
+
+
+/* =====================================
+   CAMPAIGN GRID
+===================================== */
+
+.campaign-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+
+}
+
+
+.gallery-item {
+
+    position: relative;
+
+    height: 550px;
+
+    overflow: hidden;
+
+}
+
+
+.gallery-large {
+
+    height: 700px;
+
+}
+
+
+.gallery-wide {
+
+    grid-column: span 2;
+
+    height: 600px;
+
+}
+
+
+.gallery-item img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .7s ease;
+
+}
+
+
+.gallery-item:hover img {
+
+    transform: scale(1.06);
+
+}
+
+
+.gallery-number {
+
+    position: absolute;
+
+    top: 20px;
+
+    right: 25px;
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 1.5rem;
+
+    opacity: .7;
+
+}
+
+
+
+/* =====================================
+   THE CREW
+===================================== */
+
+.the-crew {
+
+    padding: 140px 0;
+
+    background: #111;
+
+}
+
+
+.crew-members-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.crew-member {
+
+    overflow: hidden;
+
+}
+
+
+.member-photo {
+
+    height: 650px;
+
+    overflow: hidden;
+
+}
+
+
+.member-photo img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .7s ease;
+
+}
+
+
+.crew-member:hover .member-photo img {
+
+    transform: scale(1.06);
+
+}
+
+
+.member-details {
+
+    padding: 25px 5px;
+
+}
+
+
+.member-details span {
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    color: #777;
+
+}
+
+
+.member-details h3 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 2.8rem;
+
+    letter-spacing: 2px;
+
+    margin: 5px 0;
+
+}
+
+
+.member-details p {
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: #888;
+
+}
+
+
+
+/* =====================================
+   BEHIND THE SCENES
+===================================== */
+
+.behind-scenes {
+
+    padding: 150px 0;
+
+}
+
+
+.bts-intro {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 50px;
+
+}
+
+
+.bts-intro p {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 2rem;
+
+}
+
+
+.bts-intro span {
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    color: #777;
+
+}
+
+
+.bts-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.bts-item {
+
+    height: 500px;
+
+    overflow: hidden;
+
+}
+
+
+.bts-big {
+
+    height: 700px;
+
+}
+
+
+.bts-wide {
+
+    grid-column: span 2;
+
+    height: 550px;
+
+}
+
+
+.bts-item img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .7s ease;
+
+}
+
+
+.bts-item:hover img {
+
+    transform: scale(1.05);
+
+}
+
+
+
+/* =====================================
+   CREW WALL — VERSI TERACAK (BENTO STYLE)
+===================================== */
+
+.crew-wall {
+
+    padding: 140px 0;
+
+    background: #0b0b0b;
+
+}
+
+
+.wall-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(6, 1fr);
+
+    grid-auto-rows: 130px;
+
+    grid-auto-flow: dense;
+
+    gap: 10px;
+
+}
+
+
+.wall-item {
+
+    position: relative;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    transform: rotate(0deg);
+
+    transition: transform .4s ease, filter .6s ease;
+
+}
+
+
+/* Ukuran & bentuk berbeda tiap foto, biar tidak seragam (untuk 12 foto) */
+
+.wall-item:nth-child(1)  { grid-column: span 2; grid-row: span 4; }
+.wall-item:nth-child(2)  { grid-column: span 4; grid-row: span 2; }
+.wall-item:nth-child(3)  { grid-column: span 2; grid-row: span 2; }
+.wall-item:nth-child(4)  { grid-column: span 2; grid-row: span 3; }
+.wall-item:nth-child(5)  { grid-column: span 3; grid-row: span 2; }
+.wall-item:nth-child(6)  { grid-column: span 2; grid-row: span 4; }
+.wall-item:nth-child(7)  { grid-column: span 2; grid-row: span 2; }
+.wall-item:nth-child(8)  { grid-column: span 3; grid-row: span 3; }
+.wall-item:nth-child(9)  { grid-column: span 2; grid-row: span 3; }
+.wall-item:nth-child(10) { grid-column: span 3; grid-row: span 2; }
+.wall-item:nth-child(11) { grid-column: span 2; grid-row: span 4; }
+.wall-item:nth-child(12) { grid-column: span 3; grid-row: span 2; }
+
+
+/* Kemiringan acak tipis, kesan santai seperti tempelan foto */
+
+.wall-item:nth-child(1) { grid-column: span 2; grid-row: span 4; }
+.wall-item:nth-child(2) { grid-column: span 2; grid-row: span 4; }
+.wall-item:nth-child(3) { grid-column: span 2; grid-row: span 4; }
+
+/* Blok 2 (tinggi 2 unit): 3+3 = 6 kolom — dua foto landscape */
+.wall-item:nth-child(4) { grid-column: span 3; grid-row: span 2; }
+.wall-item:nth-child(5) { grid-column: span 3; grid-row: span 2; }
+
+/* Blok 3 (tinggi 2 unit): 2+2+2 = 6 kolom — tiga foto kotak kecil */
+.wall-item:nth-child(6) { grid-column: span 2; grid-row: span 2; }
+.wall-item:nth-child(7) { grid-column: span 2; grid-row: span 2; }
+.wall-item:nth-child(8) { grid-column: span 2; grid-row: span 2; }
+
+/* Blok 4 (tinggi 4 unit): 4+2 = 6 kolom — satu besar + satu potret */
+.wall-item:nth-child(9)  { grid-column: span 4; grid-row: span 4; }
+.wall-item:nth-child(10) { grid-column: span 2; grid-row: span 4; }
+
+/* Blok 5 (tinggi 2 unit): 3+3 = 6 kolom — dua foto landscape lagi */
+.wall-item:nth-child(11) { grid-column: span 3; grid-row: span 2; }
+.wall-item:nth-child(12) { grid-column: span 3; grid-row: span 2; }
+
+.wall-item img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .6s ease, filter .6s ease;
+
+}
+
+
+.wall-item:hover {
+
+    transform: rotate(0deg) scale(1.02);
+
+    z-index: 5;
+
+}
+
+
+.wall-item:hover img {
+
+    transform: scale(1.08);
+
+    filter: brightness(.65);
+
+}
+
+
+.wall-item span {
+
+    position: absolute;
+
+    bottom: 12px;
+
+    left: 15px;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    opacity: 0;
+
+    transition: .3s;
+
+    z-index: 2;
+
+}
+
+
+.wall-item:hover span {
+
+    opacity: 1;
+
+}
+
+
+
+
+
+
+/* =====================================
+   LIGHTBOX
+===================================== */
+
+.lightbox {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,.96);
+
+    z-index: 9999;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.lightbox.active {
+
+    display: flex;
+
+}
+
+
+.lightbox-content {
+
+    max-width: 85vw;
+
+    max-height: 90vh;
+
+    text-align: center;
+
+}
+
+
+.lightbox-content img {
+
+    max-width: 85vw;
+
+    max-height: 80vh;
+
+    object-fit: contain;
+
+}
+
+
+.lightbox-info {
+
+    margin-top: 15px;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    color: #aaa;
+
+}
+
+
+.lightbox button {
+
+    position: absolute;
+
+    border: none;
+
+    background: none;
+
+    color: white;
+
+    cursor: pointer;
+
+    z-index: 10;
+
+}
+
+
+.lightbox-close {
+
+    top: 25px;
+
+    right: 35px;
+
+    font-size: 45px;
+
+}
+
+
+.lightbox-prev {
+
+    left: 30px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    font-size: 70px;
+
+}
+
+
+.lightbox-next {
+
+    right: 30px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    font-size: 70px;
+
+}
+
+
+.lightbox button:hover {
+
+    color: #aaa;
+
+}
+
+
+
+/* =====================================
+   CLOSING
+===================================== */
+
+.crew-closing {
+
+    padding: 180px 0;
+
+    text-align: center;
+
+}
+
+
+.crew-closing p {
+
+    font-size: 10px;
+
+    letter-spacing: 5px;
+
+    color: #777;
+
+    margin-bottom: 30px;
+
+}
+
+
+.crew-closing h2 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: clamp(5rem, 12vw, 12rem);
+
+    line-height: .8;
+
+    letter-spacing: 5px;
+
+}
+
+
+.crew-closing h2 span {
+
+    color: #777;
+
+}
+
+
+.closing-line {
+
+    width: 100px;
+
+    height: 1px;
+
+    background: #555;
+
+    margin: 50px auto 0;
+
+}
+
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media(max-width:768px) {
+
+
+    .crew-hero {
+
+        height: 80vh;
+
+    }
+
+
+    .crew-hero h1 {
+
+        font-size: 7rem;
+
+    }
+
+
+    .hero-small {
+
+        font-size: 9px;
+
+        letter-spacing: 4px;
+
+    }
+
+
+    .crew-intro {
+
+        padding: 100px 0;
+
+    }
+
+
+    .crew-intro .container {
+
+        grid-template-columns: 1fr;
+
+        gap: 10px;
+
+    }
+
+
+    .intro-number {
+
+        font-size: 3rem;
+
+    }
+
+
+    .campaign {
+
+        padding: 90px 0;
+
+    }
+
+
+    .section-heading {
+
+        gap: 15px;
+
+        margin-bottom: 40px;
+
+    }
+
+
+    .campaign-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .gallery-item,
+    .gallery-large,
+    .gallery-wide {
+
+        height: 500px;
+
+        grid-column: span 1;
+
+    }
+
+
+    .featured-photo {
+
+        height: 60vh;
+
+    }
+
+
+    .crew-members-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .member-photo {
+
+        height: 600px;
+
+    }
+
+
+    .behind-scenes {
+
+        padding: 100px 0;
+
+    }
+
+
+    .bts-intro {
+
+        display: block;
+
+    }
+
+
+    .bts-intro span {
+
+        display: block;
+
+        margin-top: 15px;
+
+    }
+
+
+    .bts-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .bts-item,
+    .bts-big,
+    .bts-wide {
+
+        height: 500px;
+
+        grid-column: span 1;
+
+    }
+
+
+    .crew-wall {
+
+        padding: 100px 0;
+
+    }
+
+
+    .wall-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        grid-auto-rows: 160px;
+
+    }
+
+
+    .wall-item:nth-child(n) {
+
+        grid-column: span 1;
+
+        grid-row: span 2;
+
+        transform: rotate(0deg);
+
+    }
+
+
+    .lightbox-prev {
+
+        left: 10px;
+
+    }
+
+
+    .lightbox-next {
+
+        right: 10px;
+
+    }
+
+
+    .lightbox-content {
+
+        max-width: 90vw;
+
+    }
+
+
+    .lightbox-content img {
+
+        max-width: 90vw;
+
+    }
+
+
+}
